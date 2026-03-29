@@ -8,21 +8,59 @@ import Pricing from "../pricing/Pricing"
 import Blog from "../blog/Blog"
 import Services from "../services/Services"
 import Contact from "../contact/Contact"
+import SignIn from "../auth/SignIn"
+import Register from "../auth/Register"
 
 const Pages = () => {
   return (
     <>
       <Router>
-        <Header />
         <Switch>
-          <Route exact path='/' component={Home} />
-          <Route exact path='/about' component={About} />
-          <Route exact path='/services' component={Services} />
-          <Route exact path='/blog' component={Blog} />
-          <Route exact path='/pricing' component={Pricing} />
-          <Route exact path='/contact' component={Contact} />
+          <Route exact path='/' render={() => (
+            <>
+              <Header />
+              <Home />
+              <Footer />
+            </>
+          )} />
+          <Route exact path='/about' render={() => (
+            <>
+              <Header />
+              <About />
+              <Footer />
+            </>
+          )} />
+          <Route exact path='/services' render={() => (
+            <>
+              <Header />
+              <Services />
+              <Footer />
+            </>
+          )} />
+          <Route exact path='/blog' render={() => (
+            <>
+              <Header />
+              <Blog />
+              <Footer />
+            </>
+          )} />
+          <Route exact path='/pricing' render={() => (
+            <>
+              <Header />
+              <Pricing />
+              <Footer />
+            </>
+          )} />
+          <Route exact path='/contact' render={() => (
+            <>
+              <Header />
+              <Contact />
+              <Footer />
+            </>
+          )} />
+          <Route exact path='/signin' component={SignIn} />
+          <Route exact path='/register' component={Register} />
         </Switch>
-        <Footer />
       </Router>
     </>
   )

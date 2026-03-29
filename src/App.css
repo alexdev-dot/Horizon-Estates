@@ -7,6 +7,7 @@
 body {
   font-family: "Poppins", sans-serif;
   background-color: #fff;
+  font-size: 14px;
 }
 .container {
   max-width: 80%;
@@ -27,12 +28,13 @@ ul {
 }
 button {
   border-radius: 5px;
-  padding: 17px 30px;
+  padding: 12px 24px;
   background: #27ae60;
   border: none;
   color: #fff;
   cursor: pointer;
   font-weight: bold;
+  font-size: 14px;
 }
 button i {
   margin-right: 5px;
@@ -46,10 +48,11 @@ button i {
   color: #2d3954;
   font-weight: 600;
   text-transform: capitalize;
-  font-size: 35px;
+  font-size: 28px;
 }
 .heading p {
   color: #72809d;
+  font-size: 14px;
 }
 textarea,
 input {
@@ -78,6 +81,7 @@ label {
 h4 {
   font-weight: 500;
   margin-top: 10px;
+  font-size: 16px;
 }
 .shadow {
   box-shadow: 0 0 20px 0 rgb(112 121 138 / 18%);
@@ -97,7 +101,7 @@ img {
 }
 .btn2 {
   border-radius: 50px;
-  font-size: 20px;
+  font-size: 16px;
 }
 .grid4 {
   display: grid;
@@ -114,9 +118,9 @@ img {
 }
 .btn5 {
   border-radius: 50px;
-  padding: 20px 40px;
+  padding: 15px 30px;
   color: #27ae60;
-  font-size: 20px;
+  font-size: 16px;
   font-weight: 400;
   border: 5px solid #27ae601f;
   background: #fff;
@@ -148,7 +152,7 @@ img {
   padding: 120px 0;
 }
 .back h1 {
-  font-size: 40px;
+  font-size: 32px;
   font-weight: 500;
 }
 .mb {

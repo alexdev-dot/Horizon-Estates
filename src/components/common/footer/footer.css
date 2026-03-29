@@ -44,6 +44,21 @@ footer ul li {
   color: grey;
   margin-bottom: 20px;
 }
+
+footer ul li a {
+  color: grey;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer ul li a:hover {
+  color: #27ae60;
+}
+
+footer ul li span {
+  color: grey;
+  cursor: default;
+}
 .legal {
   text-align: center;
   padding: 20px;

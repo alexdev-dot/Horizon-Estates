@@ -7,23 +7,23 @@ const Hero = () => {
     <>
       <section className='hero'>
         <div className='container'>
-          <Heading title='Search Your Next Home ' subtitle='Find new & featured property located in your local city.' />
+          <Heading title='Search Your Next Home In Kenya' subtitle='Find new & featured property located in your local city.' />
 
           <form className='flex'>
             <div className='box'>
-              <span>City/Street</span>
-              <input type='text' placeholder='Location' />
+              <span>City/Area</span>
+              <input type='text' placeholder='Nairobi, Mombasa, Kisumu...' />
             </div>
             <div className='box'>
               <span>Property Type</span>
-              <input type='text' placeholder='Property Type' />
+              <input type='text' placeholder='Apartment, Villa, Mansion...' />
             </div>
             <div className='box'>
-              <span>Price Range</span>
-              <input type='text' placeholder='Price Range' />
+              <span>Price Range (KES)</span>
+              <input type='text' placeholder='e.g., 5M - 15M' />
             </div>
             <div className='box'>
-              <h4>Advance Filter</h4>
+              <h4>Advanced Filter</h4>
             </div>
             <button className='btn1'>
               <i className='fa fa-search'></i>
